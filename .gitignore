@@ -1,0 +1,39 @@
+# -------------------------
+# Virtual Environments
+# -------------------------
+venv/
+.venv/
+env/
+
+# -------------------------
+# Python Cache
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Logs & Runtime Data
+# -------------------------
+data/logs/*
+!data/logs/.gitkeep
+
+# -------------------------
+# Face Images (Privacy)
+# -------------------------
+data/known_faces/*
+!data/known_faces/.gitkeep
+
+# -------------------------
+# IDE Files
+# -------------------------
+.vscode/
+.idea/
+
+# -------------------------
+# OS Junk
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
